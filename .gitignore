@@ -1,4 +1,2 @@
-# What run.sh and benchstat write while you compare runs.
+# What run.sh writes while you compare runs.
 /new.txt
-/published.txt
-/mine.txt

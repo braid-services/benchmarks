@@ -8,15 +8,15 @@ numbers, so you can run the same benchmarks on your own machine.
 ## Reading the published numbers
 
 Median of five runs on an Apple M3 Max with Go 1.27.3 (macOS arm64),
-4 December 2026:
+9 December 2026:
 
 | Library | Local send | Local call | Remote send | Remote call |
 | --- | ---: | ---: | ---: | ---: |
-| proc | 17.0M msg/s | 0.85 µs | 3.0M msg/s | 37.3 µs |
-| Ergo v3 | 4.7M msg/s | 3.28 µs | 1.8M msg/s | 47.6 µs |
-| Hollywood | 15.4M msg/s | 2.56 µs | 4.6M msg/s | 38.2 µs |
-| GoAkt | 10.6M msg/s | 0.63 µs | 1.9M msg/s | 36.6 µs |
-| Proto.Actor | 4.7M msg/s | 2.55 µs | 3.0M msg/s | 56.1 µs |
+| proc | 16.4M msg/s | 0.86 µs | 2.9M msg/s | 36.9 µs |
+| Ergo v3 | 4.7M msg/s | 3.21 µs | 1.8M msg/s | 48.8 µs |
+| Hollywood | 15.5M msg/s | 2.54 µs | 4.6M msg/s | 37.8 µs |
+| GoAkt | 10.0M msg/s | 0.64 µs | 1.9M msg/s | 37.1 µs |
+| Proto.Actor | 5.5M msg/s | 2.65 µs | 3.0M msg/s | 57.2 µs |
 
 Send counts the messages the receiver handles per second (higher is
 better). Call times a request and its reply (lower is better).
@@ -29,12 +29,6 @@ better). Call times a request and its reply (lower is better).
 | [Hollywood](https://github.com/anthdm/hollywood) | v1.0.5 |
 | [GoAkt](https://github.com/tochemey/goakt) | v4.5.6 |
 | [Proto.Actor](https://github.com/asynkron/protoactor-go) | its development branch at 288962e, since it has no release tags |
-
-The drivers come from the benchmark suite of grpcproc, proc's predecessor,
-at [de3fcf2](https://github.com/floatdrop/grpcproc/tree/de3fcf2cdf56f1f9cdaf8106dac0015cba1cf671/benchmarks).
-`results.txt` was taken with that suite, so its packages are named under
-`github.com/floatdrop/grpcproc`. The drivers here are the same, with proc's
-driver adapted to proc's API.
 
 ## What each benchmark measures
 
@@ -98,13 +92,10 @@ against one echo, which braid.services leaves out.
 ## Comparing your run with the published one
 
 [benchstat](https://pkg.go.dev/golang.org/x/perf/cmd/benchstat) compares
-two runs once their packages share names, and once it skips what tells the
-runs apart:
+two runs once it skips the lines that tell them apart:
 
 ```sh
-sed 's|^pkg: .*/benchmarks/|pkg: |' results.txt > published.txt
-sed 's|^pkg: .*/benchmarks/|pkg: |' new.txt > mine.txt
-go run golang.org/x/perf/cmd/benchstat@latest -ignore date,suite,cpu,goos,goarch published.txt mine.txt
+go run golang.org/x/perf/cmd/benchstat@latest -ignore date,suite,cpu,goos,goarch results.txt new.txt
 ```
 
 Your machine's numbers will differ from an M3 Max's. Compare the libraries
