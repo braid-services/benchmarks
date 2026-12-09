@@ -12,11 +12,11 @@ Median of five runs on an Apple M3 Max with Go 1.27.3 (macOS arm64),
 
 | Library | Local send | Local call | Remote send | Remote call |
 | --- | ---: | ---: | ---: | ---: |
-| proc | 12.4M msg/s | 0.89 µs | 2.8M msg/s | 37.3 µs |
-| Ergo v3 | 4.7M msg/s | 3.28 µs | 1.8M msg/s | 50.1 µs |
-| Hollywood | 16.2M msg/s | 2.61 µs | 4.6M msg/s | 39.2 µs |
-| GoAkt | 9.2M msg/s | 0.64 µs | 1.7M msg/s | 36.6 µs |
-| Proto.Actor | 5.3M msg/s | 2.61 µs | 2.9M msg/s | 57.2 µs |
+| proc | 15.5M msg/s | 0.86 µs | 3.1M msg/s | 35.5 µs |
+| Ergo v3 | 5.1M msg/s | 3.10 µs | 1.8M msg/s | 50.1 µs |
+| Hollywood | 15.8M msg/s | 2.44 µs | 4.8M msg/s | 37.7 µs |
+| GoAkt | 9.5M msg/s | 0.63 µs | 1.9M msg/s | 37.3 µs |
+| Proto.Actor | 5.4M msg/s | 2.38 µs | 3.2M msg/s | 55.2 µs |
 
 Send counts the messages the receiver handles per second (higher is
 better). Call times a request and its reply (lower is better).
