@@ -24,7 +24,7 @@ better). Call times a request and its reply (lower is better).
 
 | Library | Version |
 | --- | --- |
-| [proc](https://github.com/braid-services/proc) | [v0.3.0](https://github.com/braid-services/proc/releases/tag/v0.3.0) |
+| [proc](https://github.com/braid-services/proc) | [v0.3.1](https://github.com/braid-services/proc/releases/tag/v0.3.1) |
 | [Ergo](https://ergo.services) | 3.3.0, module version v1.999.330 |
 | [Hollywood](https://github.com/anthdm/hollywood) | v1.0.5 |
 | [GoAkt](https://github.com/tochemey/goakt) | v4.5.6 |
