@@ -12,11 +12,11 @@ Median of five runs on an Apple M3 Max with Go 1.27.3 (macOS arm64),
 
 | Library | Local send | Local call | Remote send | Remote call |
 | --- | ---: | ---: | ---: | ---: |
-| proc | 15.5M msg/s | 0.86 µs | 3.1M msg/s | 35.5 µs |
-| Ergo v3 | 5.1M msg/s | 3.10 µs | 1.8M msg/s | 50.1 µs |
-| Hollywood | 15.8M msg/s | 2.44 µs | 4.8M msg/s | 37.7 µs |
-| GoAkt | 9.5M msg/s | 0.63 µs | 1.9M msg/s | 37.3 µs |
-| Proto.Actor | 5.4M msg/s | 2.38 µs | 3.2M msg/s | 55.2 µs |
+| proc | 17.1M msg/s | 0.86 µs | 3.5M msg/s | 36.0 µs |
+| Ergo v3 | 4.9M msg/s | 3.06 µs | 1.8M msg/s | 47.4 µs |
+| Hollywood | 15.9M msg/s | 2.45 µs | 4.7M msg/s | 37.3 µs |
+| GoAkt | 10.1M msg/s | 0.63 µs | 1.9M msg/s | 35.0 µs |
+| Proto.Actor | 5.4M msg/s | 2.39 µs | 3.2M msg/s | 54.7 µs |
 
 Send counts the messages the receiver handles per second (higher is
 better). Call times a request and its reply (lower is better).
@@ -24,7 +24,7 @@ better). Call times a request and its reply (lower is better).
 
 | Library | Version |
 | --- | --- |
-| [proc](https://github.com/braid-services/proc) | [v0.3.1](https://github.com/braid-services/proc/releases/tag/v0.3.1) |
+| [proc](https://github.com/braid-services/proc) | [v0.3.2](https://github.com/braid-services/proc/releases/tag/v0.3.2) |
 | [Ergo](https://ergo.services) | 3.3.0, module version v1.999.330 |
 | [Hollywood](https://github.com/anthdm/hollywood) | v1.0.5 |
 | [GoAkt](https://github.com/tochemey/goakt) | v4.5.6 |
