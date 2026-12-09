@@ -1,0 +1,138 @@
+date: 2026-12-04
+suite: de3fcf2cdf56f1f9cdaf8106dac0015cba1cf671
+go version go1.27.3 darwin/arm64
+braid.services/proc v0.0.0-20261204143930-4a94fa787785
+ergo.services/ergo v1.999.330
+github.com/anthdm/hollywood v1.0.5
+github.com/tochemey/goakt/v4 v4.5.6
+github.com/asynkron/protoactor-go v0.0.0-20260118094027-288962e52f3f
+goos: darwin
+goarch: arm64
+pkg: github.com/floatdrop/grpcproc/benchmarks/proc
+cpu: Apple M3 Max
+BenchmarkLocalSend-14        	10307557	        59.02 ns/op	       2 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	10243386	        59.27 ns/op	       4 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	10275600	        58.74 ns/op	       4 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	10437913	        58.40 ns/op	       2 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	10206836	        58.80 ns/op	       3 B/op	       0 allocs/op
+BenchmarkLocalRequest-14     	  667456	       840.4 ns/op	     144 B/op	       2 allocs/op
+BenchmarkLocalRequest-14     	  699246	       852.7 ns/op	     144 B/op	       2 allocs/op
+BenchmarkLocalRequest-14     	  695560	       848.3 ns/op	     144 B/op	       2 allocs/op
+BenchmarkLocalRequest-14     	  676748	       846.6 ns/op	     144 B/op	       2 allocs/op
+BenchmarkLocalRequest-14     	  694215	       850.9 ns/op	     144 B/op	       2 allocs/op
+BenchmarkRemoteSend-14       	 1775874	       327.0 ns/op	     573 B/op	       6 allocs/op
+BenchmarkRemoteSend-14       	 1823798	       325.3 ns/op	     574 B/op	       6 allocs/op
+BenchmarkRemoteSend-14       	 1819174	       328.0 ns/op	     578 B/op	       6 allocs/op
+BenchmarkRemoteSend-14       	 1818136	       328.6 ns/op	     568 B/op	       6 allocs/op
+BenchmarkRemoteSend-14       	 1717320	       339.3 ns/op	     574 B/op	       6 allocs/op
+BenchmarkRemoteRequest-14    	   16836	     36228 ns/op	    2342 B/op	      43 allocs/op
+BenchmarkRemoteRequest-14    	   17029	     36196 ns/op	    2353 B/op	      43 allocs/op
+BenchmarkRemoteRequest-14    	   16707	     37348 ns/op	    2333 B/op	      43 allocs/op
+BenchmarkRemoteRequest-14    	   16717	     37887 ns/op	    2347 B/op	      43 allocs/op
+BenchmarkRemoteRequest-14    	   15934	     37963 ns/op	    2360 B/op	      43 allocs/op
+PASS
+ok  	github.com/floatdrop/grpcproc/benchmarks/proc	17.052s
+goos: darwin
+goarch: arm64
+pkg: github.com/floatdrop/grpcproc/benchmarks/ergo
+cpu: Apple M3 Max
+BenchmarkLocalSend-14        	 2516144	       222.4 ns/op	      89 B/op	       3 allocs/op
+BenchmarkLocalSend-14        	 2693059	       212.4 ns/op	      90 B/op	       3 allocs/op
+BenchmarkLocalSend-14        	 2845484	       210.0 ns/op	      90 B/op	       3 allocs/op
+BenchmarkLocalSend-14        	 2857359	       212.4 ns/op	      90 B/op	       3 allocs/op
+BenchmarkLocalSend-14        	 2888173	       216.2 ns/op	      90 B/op	       3 allocs/op
+BenchmarkLocalRequest-14     	  174816	      3204 ns/op	     168 B/op	       5 allocs/op
+BenchmarkLocalRequest-14     	  184359	      3269 ns/op	     168 B/op	       5 allocs/op
+BenchmarkLocalRequest-14     	  178182	      3299 ns/op	     168 B/op	       5 allocs/op
+BenchmarkLocalRequest-14     	  176690	      3281 ns/op	     168 B/op	       5 allocs/op
+BenchmarkLocalRequest-14     	  169256	      3290 ns/op	     168 B/op	       5 allocs/op
+BenchmarkRemoteSend-14       	 1077998	       537.5 ns/op	     490 B/op	      10 allocs/op
+BenchmarkRemoteSend-14       	  934033	       571.4 ns/op	     484 B/op	      10 allocs/op
+BenchmarkRemoteSend-14       	  909918	       561.4 ns/op	     480 B/op	      10 allocs/op
+BenchmarkRemoteSend-14       	  939414	       559.6 ns/op	     478 B/op	      10 allocs/op
+BenchmarkRemoteSend-14       	  952732	       561.7 ns/op	     479 B/op	      10 allocs/op
+BenchmarkRemoteRequest-14    	   12534	     46666 ns/op	    1020 B/op	      21 allocs/op
+BenchmarkRemoteRequest-14    	   12567	     47181 ns/op	    1017 B/op	      21 allocs/op
+BenchmarkRemoteRequest-14    	   12710	     47606 ns/op	    1024 B/op	      21 allocs/op
+BenchmarkRemoteRequest-14    	   12858	     48224 ns/op	    1014 B/op	      21 allocs/op
+BenchmarkRemoteRequest-14    	   12450	     49645 ns/op	    1026 B/op	      21 allocs/op
+PASS
+ok  	github.com/floatdrop/grpcproc/benchmarks/ergo	16.433s
+goos: darwin
+goarch: arm64
+pkg: github.com/floatdrop/grpcproc/benchmarks/hollywood
+cpu: Apple M3 Max
+BenchmarkLocalSend-14        	 9371584	        64.92 ns/op	      25 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 9326388	        64.78 ns/op	      25 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 9237039	        64.82 ns/op	      25 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 9279019	        64.88 ns/op	      25 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 9128755	        63.88 ns/op	      25 B/op	       0 allocs/op
+BenchmarkLocalRequest-14     	  234214	      2538 ns/op	     703 B/op	      12 allocs/op
+BenchmarkLocalRequest-14     	  231590	      2547 ns/op	     703 B/op	      12 allocs/op
+BenchmarkLocalRequest-14     	  217028	      2605 ns/op	     703 B/op	      13 allocs/op
+BenchmarkLocalRequest-14     	  225462	      2596 ns/op	     703 B/op	      12 allocs/op
+BenchmarkLocalRequest-14     	  231412	      2558 ns/op	     703 B/op	      12 allocs/op
+BenchmarkRemoteSend-14       	 2638674	       221.0 ns/op	     459 B/op	       7 allocs/op
+BenchmarkRemoteSend-14       	 2787739	       211.3 ns/op	     477 B/op	       7 allocs/op
+BenchmarkRemoteSend-14       	 2821312	       218.4 ns/op	     477 B/op	       7 allocs/op
+BenchmarkRemoteSend-14       	 2730525	       218.4 ns/op	     458 B/op	       7 allocs/op
+BenchmarkRemoteSend-14       	 2834704	       202.0 ns/op	     477 B/op	       7 allocs/op
+BenchmarkRemoteRequest-14    	   18444	     39368 ns/op	    2913 B/op	      66 allocs/op
+BenchmarkRemoteRequest-14    	   13478	     43911 ns/op	    2913 B/op	      66 allocs/op
+BenchmarkRemoteRequest-14    	   14719	     38167 ns/op	    2914 B/op	      66 allocs/op
+BenchmarkRemoteRequest-14    	   15858	     37118 ns/op	    2914 B/op	      66 allocs/op
+BenchmarkRemoteRequest-14    	   15996	     37670 ns/op	    2913 B/op	      66 allocs/op
+PASS
+ok  	github.com/floatdrop/grpcproc/benchmarks/hollywood	16.643s
+goos: darwin
+goarch: arm64
+pkg: github.com/floatdrop/grpcproc/benchmarks/goakt
+cpu: Apple M3 Max
+BenchmarkLocalSend-14        	 6918188	        88.86 ns/op	      27 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 5810260	        93.70 ns/op	      26 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 5267892	       121.4 ns/op	      40 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 5373481	       104.8 ns/op	      36 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 6758468	        94.03 ns/op	      33 B/op	       0 allocs/op
+BenchmarkLocalRequest-14     	 1000000	       626.6 ns/op	     128 B/op	       2 allocs/op
+BenchmarkLocalRequest-14     	  938575	       632.4 ns/op	     128 B/op	       2 allocs/op
+BenchmarkLocalRequest-14     	  914569	       635.3 ns/op	     128 B/op	       2 allocs/op
+BenchmarkLocalRequest-14     	  937249	       634.1 ns/op	     128 B/op	       2 allocs/op
+BenchmarkLocalRequest-14     	  949147	       627.5 ns/op	     128 B/op	       2 allocs/op
+BenchmarkRemoteSend-14       	 1000000	       548.9 ns/op	     607 B/op	       8 allocs/op
+BenchmarkRemoteSend-14       	 1000000	       539.3 ns/op	     604 B/op	       8 allocs/op
+BenchmarkRemoteSend-14       	 1000000	       520.3 ns/op	     614 B/op	       8 allocs/op
+BenchmarkRemoteSend-14       	 1228612	       531.5 ns/op	     623 B/op	       8 allocs/op
+BenchmarkRemoteSend-14       	 1000000	       547.9 ns/op	     609 B/op	       8 allocs/op
+BenchmarkRemoteRequest-14    	   16774	     36369 ns/op	    2289 B/op	      42 allocs/op
+BenchmarkRemoteRequest-14    	   17083	     37833 ns/op	    2289 B/op	      42 allocs/op
+BenchmarkRemoteRequest-14    	   15175	     36267 ns/op	    2290 B/op	      42 allocs/op
+BenchmarkRemoteRequest-14    	   15186	     39692 ns/op	    2289 B/op	      42 allocs/op
+BenchmarkRemoteRequest-14    	   16546	     36562 ns/op	    2289 B/op	      42 allocs/op
+PASS
+ok  	github.com/floatdrop/grpcproc/benchmarks/goakt	16.048s
+goos: darwin
+goarch: arm64
+pkg: github.com/floatdrop/grpcproc/benchmarks/protoactor
+cpu: Apple M3 Max
+BenchmarkLocalSend-14        	 2950730	       188.5 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 3111638	       217.0 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 2965454	       215.5 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 3071881	       197.7 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 2846506	       211.1 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLocalRequest-14     	  207636	      2655 ns/op	     557 B/op	      10 allocs/op
+BenchmarkLocalRequest-14     	  232188	      2421 ns/op	     552 B/op	      10 allocs/op
+BenchmarkLocalRequest-14     	  227302	      2614 ns/op	     553 B/op	      10 allocs/op
+BenchmarkLocalRequest-14     	  218868	      2431 ns/op	     555 B/op	      10 allocs/op
+BenchmarkLocalRequest-14     	  245604	      2548 ns/op	     550 B/op	      10 allocs/op
+BenchmarkRemoteSend-14       	 1957304	       324.7 ns/op	     553 B/op	       9 allocs/op
+BenchmarkRemoteSend-14       	 1934187	       315.5 ns/op	     552 B/op	       9 allocs/op
+BenchmarkRemoteSend-14       	 1808725	       328.0 ns/op	     554 B/op	       9 allocs/op
+BenchmarkRemoteSend-14       	 1641613	       347.2 ns/op	     555 B/op	       9 allocs/op
+BenchmarkRemoteSend-14       	 1852630	       335.4 ns/op	     553 B/op	       9 allocs/op
+BenchmarkRemoteRequest-14    	   10449	     55779 ns/op	    4342 B/op	     103 allocs/op
+BenchmarkRemoteRequest-14    	   10000	     56067 ns/op	    4354 B/op	     103 allocs/op
+BenchmarkRemoteRequest-14    	   10000	     56792 ns/op	    4358 B/op	     103 allocs/op
+BenchmarkRemoteRequest-14    	   10000	     58470 ns/op	    4351 B/op	     103 allocs/op
+BenchmarkRemoteRequest-14    	   10000	     54999 ns/op	    4340 B/op	     103 allocs/op
+PASS
+ok  	github.com/floatdrop/grpcproc/benchmarks/protoactor	15.889s
