@@ -1,7 +1,7 @@
-date: 2026-12-09
-suite: 3b7374ff6a5db76f8a48d9d43b8062f86a9e1413
+date: 2026-12-10
+suite: 121da05d4e096fb1aa799390e1f9a94241a10710
 go version go1.27.3 darwin/arm64
-braid.services/proc v0.3.2
+braid.services/proc v0.4.0
 ergo.services/ergo v1.999.330
 github.com/anthdm/hollywood v1.0.5
 github.com/tochemey/goakt/v4 v4.5.6
@@ -10,129 +10,129 @@ goos: darwin
 goarch: arm64
 pkg: github.com/braid-services/benchmarks/proc
 cpu: Apple M3 Max
-BenchmarkLocalSend-14        	10164457	        57.78 ns/op	       4 B/op	       0 allocs/op
-BenchmarkLocalSend-14        	10314646	        57.20 ns/op	       1 B/op	       0 allocs/op
-BenchmarkLocalSend-14        	 9535501	        58.33 ns/op	       1 B/op	       0 allocs/op
-BenchmarkLocalSend-14        	 9777187	        59.32 ns/op	       2 B/op	       0 allocs/op
-BenchmarkLocalSend-14        	10414887	        58.32 ns/op	       2 B/op	       0 allocs/op
-BenchmarkLocalRequest-14     	  673999	       866.6 ns/op	     144 B/op	       2 allocs/op
-BenchmarkLocalRequest-14     	  707658	       853.9 ns/op	     144 B/op	       2 allocs/op
-BenchmarkLocalRequest-14     	  757558	       862.0 ns/op	     144 B/op	       2 allocs/op
-BenchmarkLocalRequest-14     	  703626	       862.1 ns/op	     144 B/op	       2 allocs/op
-BenchmarkLocalRequest-14     	  699952	       858.7 ns/op	     144 B/op	       2 allocs/op
-BenchmarkRemoteSend-14       	 2069204	       283.9 ns/op	     312 B/op	       3 allocs/op
-BenchmarkRemoteSend-14       	 1973404	       285.5 ns/op	     302 B/op	       3 allocs/op
-BenchmarkRemoteSend-14       	 2026773	       286.8 ns/op	     302 B/op	       3 allocs/op
-BenchmarkRemoteSend-14       	 1987171	       289.8 ns/op	     301 B/op	       3 allocs/op
-BenchmarkRemoteSend-14       	 2020477	       300.2 ns/op	     314 B/op	       3 allocs/op
-BenchmarkRemoteRequest-14    	   16720	     35963 ns/op	    1772 B/op	      35 allocs/op
-BenchmarkRemoteRequest-14    	   16945	     35388 ns/op	    1798 B/op	      35 allocs/op
-BenchmarkRemoteRequest-14    	   16848	     35721 ns/op	    1758 B/op	      35 allocs/op
-BenchmarkRemoteRequest-14    	   16750	     36242 ns/op	    1789 B/op	      35 allocs/op
-BenchmarkRemoteRequest-14    	   16323	     36712 ns/op	    1775 B/op	      35 allocs/op
+BenchmarkLocalSend-14        	10245537	        58.30 ns/op	       1 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 9987556	        59.10 ns/op	       1 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	10323690	        59.42 ns/op	       3 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	10016338	        59.47 ns/op	       2 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	10100109	        59.07 ns/op	       1 B/op	       0 allocs/op
+BenchmarkLocalRequest-14     	  704852	       838.4 ns/op	     144 B/op	       2 allocs/op
+BenchmarkLocalRequest-14     	  677934	       849.8 ns/op	     144 B/op	       2 allocs/op
+BenchmarkLocalRequest-14     	  708231	       854.0 ns/op	     144 B/op	       2 allocs/op
+BenchmarkLocalRequest-14     	  705128	       853.8 ns/op	     144 B/op	       2 allocs/op
+BenchmarkLocalRequest-14     	  727106	       853.9 ns/op	     144 B/op	       2 allocs/op
+BenchmarkRemoteSend-14       	 1317938	       485.9 ns/op	     439 B/op	       3 allocs/op
+BenchmarkRemoteSend-14       	 1236219	       487.8 ns/op	     436 B/op	       3 allocs/op
+BenchmarkRemoteSend-14       	 1235096	       479.0 ns/op	     426 B/op	       3 allocs/op
+BenchmarkRemoteSend-14       	 1231838	       484.4 ns/op	     430 B/op	       3 allocs/op
+BenchmarkRemoteSend-14       	 1242274	       492.3 ns/op	     432 B/op	       3 allocs/op
+BenchmarkRemoteRequest-14    	   16674	     36054 ns/op	    1790 B/op	      35 allocs/op
+BenchmarkRemoteRequest-14    	   16737	     36238 ns/op	    1780 B/op	      35 allocs/op
+BenchmarkRemoteRequest-14    	   16806	     35367 ns/op	    1767 B/op	      35 allocs/op
+BenchmarkRemoteRequest-14    	   16905	     35222 ns/op	    1769 B/op	      35 allocs/op
+BenchmarkRemoteRequest-14    	   16968	     34778 ns/op	    1757 B/op	      35 allocs/op
 PASS
-ok  	github.com/braid-services/benchmarks/proc	17.181s
+ok  	github.com/braid-services/benchmarks/proc	17.571s
 goos: darwin
 goarch: arm64
 pkg: github.com/braid-services/benchmarks/ergo
 cpu: Apple M3 Max
-BenchmarkLocalSend-14        	 2981779	       198.1 ns/op	      90 B/op	       3 allocs/op
-BenchmarkLocalSend-14        	 3046478	       200.6 ns/op	      90 B/op	       3 allocs/op
-BenchmarkLocalSend-14        	 2989564	       202.2 ns/op	      90 B/op	       3 allocs/op
-BenchmarkLocalSend-14        	 2955921	       202.3 ns/op	      91 B/op	       3 allocs/op
-BenchmarkLocalSend-14        	 2939362	       204.9 ns/op	      90 B/op	       3 allocs/op
-BenchmarkLocalRequest-14     	  195879	      3057 ns/op	     168 B/op	       5 allocs/op
-BenchmarkLocalRequest-14     	  190786	      3024 ns/op	     168 B/op	       5 allocs/op
-BenchmarkLocalRequest-14     	  198952	      3035 ns/op	     168 B/op	       5 allocs/op
-BenchmarkLocalRequest-14     	  195579	      3148 ns/op	     168 B/op	       5 allocs/op
-BenchmarkLocalRequest-14     	  189205	      3132 ns/op	     168 B/op	       5 allocs/op
-BenchmarkRemoteSend-14       	 1063074	       562.9 ns/op	     490 B/op	      10 allocs/op
-BenchmarkRemoteSend-14       	 1000000	       542.6 ns/op	     488 B/op	      10 allocs/op
-BenchmarkRemoteSend-14       	  941988	       537.5 ns/op	     486 B/op	      10 allocs/op
-BenchmarkRemoteSend-14       	  917846	       558.1 ns/op	     479 B/op	      10 allocs/op
-BenchmarkRemoteSend-14       	 1110006	       536.1 ns/op	     481 B/op	      10 allocs/op
-BenchmarkRemoteRequest-14    	   12625	     47638 ns/op	    1021 B/op	      21 allocs/op
-BenchmarkRemoteRequest-14    	   12446	     47428 ns/op	    1017 B/op	      21 allocs/op
-BenchmarkRemoteRequest-14    	   12817	     46563 ns/op	    1017 B/op	      21 allocs/op
-BenchmarkRemoteRequest-14    	   12775	     48685 ns/op	    1008 B/op	      21 allocs/op
-BenchmarkRemoteRequest-14    	   12788	     46925 ns/op	    1006 B/op	      21 allocs/op
+BenchmarkLocalSend-14        	 2904964	       197.0 ns/op	      90 B/op	       3 allocs/op
+BenchmarkLocalSend-14        	 3112432	       199.6 ns/op	      90 B/op	       3 allocs/op
+BenchmarkLocalSend-14        	 2945245	       198.9 ns/op	      90 B/op	       3 allocs/op
+BenchmarkLocalSend-14        	 2984132	       204.8 ns/op	      90 B/op	       3 allocs/op
+BenchmarkLocalSend-14        	 2976110	       205.5 ns/op	      90 B/op	       3 allocs/op
+BenchmarkLocalRequest-14     	  188158	      3143 ns/op	     168 B/op	       5 allocs/op
+BenchmarkLocalRequest-14     	  189418	      3128 ns/op	     168 B/op	       5 allocs/op
+BenchmarkLocalRequest-14     	  188488	      3147 ns/op	     168 B/op	       5 allocs/op
+BenchmarkLocalRequest-14     	  192336	      3121 ns/op	     168 B/op	       5 allocs/op
+BenchmarkLocalRequest-14     	  187078	      3140 ns/op	     168 B/op	       5 allocs/op
+BenchmarkRemoteSend-14       	 1070924	       563.3 ns/op	     485 B/op	      10 allocs/op
+BenchmarkRemoteSend-14       	  947418	       550.6 ns/op	     482 B/op	      10 allocs/op
+BenchmarkRemoteSend-14       	  954204	       553.4 ns/op	     482 B/op	      10 allocs/op
+BenchmarkRemoteSend-14       	 1000000	       554.9 ns/op	     481 B/op	      10 allocs/op
+BenchmarkRemoteSend-14       	 1095637	       538.5 ns/op	     486 B/op	      10 allocs/op
+BenchmarkRemoteRequest-14    	   12606	     47136 ns/op	    1019 B/op	      21 allocs/op
+BenchmarkRemoteRequest-14    	   12532	     47144 ns/op	    1019 B/op	      21 allocs/op
+BenchmarkRemoteRequest-14    	   12570	     47481 ns/op	    1021 B/op	      21 allocs/op
+BenchmarkRemoteRequest-14    	   12750	     47442 ns/op	    1011 B/op	      21 allocs/op
+BenchmarkRemoteRequest-14    	   12601	     47504 ns/op	    1006 B/op	      21 allocs/op
 PASS
-ok  	github.com/braid-services/benchmarks/ergo	16.884s
+ok  	github.com/braid-services/benchmarks/ergo	16.975s
 goos: darwin
 goarch: arm64
 pkg: github.com/braid-services/benchmarks/hollywood
 cpu: Apple M3 Max
-BenchmarkLocalSend-14        	 9532442	        62.70 ns/op	      25 B/op	       0 allocs/op
-BenchmarkLocalSend-14        	 9418548	        62.88 ns/op	      25 B/op	       0 allocs/op
-BenchmarkLocalSend-14        	 9721466	        62.86 ns/op	      25 B/op	       0 allocs/op
-BenchmarkLocalSend-14        	 9474886	        62.97 ns/op	      25 B/op	       0 allocs/op
-BenchmarkLocalSend-14        	 9486446	        63.22 ns/op	      25 B/op	       0 allocs/op
-BenchmarkLocalRequest-14     	  241687	      2453 ns/op	     703 B/op	      12 allocs/op
-BenchmarkLocalRequest-14     	  240318	      2453 ns/op	     703 B/op	      12 allocs/op
-BenchmarkLocalRequest-14     	  240651	      2459 ns/op	     703 B/op	      12 allocs/op
-BenchmarkLocalRequest-14     	  246302	      2440 ns/op	     703 B/op	      12 allocs/op
-BenchmarkLocalRequest-14     	  242835	      2456 ns/op	     703 B/op	      12 allocs/op
-BenchmarkRemoteSend-14       	 2700842	       216.1 ns/op	     477 B/op	       7 allocs/op
-BenchmarkRemoteSend-14       	 2834330	       211.7 ns/op	     476 B/op	       7 allocs/op
-BenchmarkRemoteSend-14       	 2768391	       212.2 ns/op	     476 B/op	       7 allocs/op
-BenchmarkRemoteSend-14       	 2708497	       211.9 ns/op	     458 B/op	       7 allocs/op
-BenchmarkRemoteSend-14       	 2664837	       217.4 ns/op	     479 B/op	       7 allocs/op
-BenchmarkRemoteRequest-14    	   15574	     36949 ns/op	    2913 B/op	      66 allocs/op
-BenchmarkRemoteRequest-14    	   15986	     37323 ns/op	    2913 B/op	      66 allocs/op
-BenchmarkRemoteRequest-14    	   15967	     37302 ns/op	    2913 B/op	      66 allocs/op
-BenchmarkRemoteRequest-14    	   16092	     37274 ns/op	    2913 B/op	      66 allocs/op
-BenchmarkRemoteRequest-14    	   16014	     37233 ns/op	    2913 B/op	      66 allocs/op
+BenchmarkLocalSend-14        	 9691848	        62.19 ns/op	      25 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 9597888	        62.33 ns/op	      25 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 9541225	        62.24 ns/op	      25 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 9516262	        62.18 ns/op	      25 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 9604904	        62.08 ns/op	      25 B/op	       0 allocs/op
+BenchmarkLocalRequest-14     	  234492	      2450 ns/op	     703 B/op	      12 allocs/op
+BenchmarkLocalRequest-14     	  240153	      2459 ns/op	     703 B/op	      12 allocs/op
+BenchmarkLocalRequest-14     	  245173	      2453 ns/op	     703 B/op	      12 allocs/op
+BenchmarkLocalRequest-14     	  245528	      2457 ns/op	     703 B/op	      12 allocs/op
+BenchmarkLocalRequest-14     	  241143	      2461 ns/op	     703 B/op	      12 allocs/op
+BenchmarkRemoteSend-14       	 2808562	       213.6 ns/op	     476 B/op	       7 allocs/op
+BenchmarkRemoteSend-14       	 2826762	       216.1 ns/op	     475 B/op	       7 allocs/op
+BenchmarkRemoteSend-14       	 2819212	       211.6 ns/op	     458 B/op	       7 allocs/op
+BenchmarkRemoteSend-14       	 2775468	       209.4 ns/op	     478 B/op	       7 allocs/op
+BenchmarkRemoteSend-14       	 2831848	       211.7 ns/op	     475 B/op	       7 allocs/op
+BenchmarkRemoteRequest-14    	   15733	     37585 ns/op	    2914 B/op	      66 allocs/op
+BenchmarkRemoteRequest-14    	   15861	     37281 ns/op	    2913 B/op	      66 allocs/op
+BenchmarkRemoteRequest-14    	   16005	     37597 ns/op	    2913 B/op	      66 allocs/op
+BenchmarkRemoteRequest-14    	   15997	     37379 ns/op	    2912 B/op	      66 allocs/op
+BenchmarkRemoteRequest-14    	   16024	     37923 ns/op	    2913 B/op	      66 allocs/op
 PASS
-ok  	github.com/braid-services/benchmarks/hollywood	16.334s
+ok  	github.com/braid-services/benchmarks/hollywood	16.400s
 goos: darwin
 goarch: arm64
 pkg: github.com/braid-services/benchmarks/goakt
 cpu: Apple M3 Max
-BenchmarkLocalSend-14        	 6040918	        84.83 ns/op	      29 B/op	       0 allocs/op
-BenchmarkLocalSend-14        	 6814102	        98.56 ns/op	      34 B/op	       0 allocs/op
-BenchmarkLocalSend-14        	 5925201	       107.8 ns/op	      40 B/op	       0 allocs/op
-BenchmarkLocalSend-14        	 5980564	       108.6 ns/op	      41 B/op	       0 allocs/op
-BenchmarkLocalSend-14        	 5666210	        93.23 ns/op	      30 B/op	       0 allocs/op
-BenchmarkLocalRequest-14     	  909854	       630.3 ns/op	     128 B/op	       2 allocs/op
-BenchmarkLocalRequest-14     	  926354	       631.5 ns/op	     128 B/op	       2 allocs/op
-BenchmarkLocalRequest-14     	  907194	       632.5 ns/op	     128 B/op	       2 allocs/op
-BenchmarkLocalRequest-14     	  895995	       633.9 ns/op	     128 B/op	       2 allocs/op
-BenchmarkLocalRequest-14     	  925240	       632.3 ns/op	     128 B/op	       2 allocs/op
-BenchmarkRemoteSend-14       	 1097582	       468.5 ns/op	     582 B/op	       7 allocs/op
-BenchmarkRemoteSend-14       	 1000000	       519.3 ns/op	     619 B/op	       8 allocs/op
-BenchmarkRemoteSend-14       	 1268406	       483.1 ns/op	     567 B/op	       7 allocs/op
-BenchmarkRemoteSend-14       	 1000000	       521.1 ns/op	     609 B/op	       8 allocs/op
-BenchmarkRemoteSend-14       	 1272500	       528.8 ns/op	     615 B/op	       8 allocs/op
-BenchmarkRemoteRequest-14    	   16251	     35453 ns/op	    2289 B/op	      42 allocs/op
-BenchmarkRemoteRequest-14    	   15711	     34891 ns/op	    2289 B/op	      42 allocs/op
-BenchmarkRemoteRequest-14    	   15980	     35176 ns/op	    2289 B/op	      42 allocs/op
-BenchmarkRemoteRequest-14    	   17052	     34726 ns/op	    2290 B/op	      42 allocs/op
-BenchmarkRemoteRequest-14    	   17182	     34952 ns/op	    2289 B/op	      42 allocs/op
+BenchmarkLocalSend-14        	 6318790	        83.44 ns/op	      29 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 5713650	       103.9 ns/op	      37 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 5916879	        99.31 ns/op	      38 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 6611833	        97.56 ns/op	      36 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 6736520	        86.21 ns/op	      26 B/op	       0 allocs/op
+BenchmarkLocalRequest-14     	  975008	       618.3 ns/op	     128 B/op	       2 allocs/op
+BenchmarkLocalRequest-14     	  947722	       618.1 ns/op	     128 B/op	       2 allocs/op
+BenchmarkLocalRequest-14     	  937694	       619.1 ns/op	     128 B/op	       2 allocs/op
+BenchmarkLocalRequest-14     	  990384	       614.5 ns/op	     128 B/op	       2 allocs/op
+BenchmarkLocalRequest-14     	  960242	       619.6 ns/op	     128 B/op	       2 allocs/op
+BenchmarkRemoteSend-14       	 1254388	       467.4 ns/op	     569 B/op	       7 allocs/op
+BenchmarkRemoteSend-14       	 1248764	       454.2 ns/op	     568 B/op	       7 allocs/op
+BenchmarkRemoteSend-14       	 1329081	       486.9 ns/op	     589 B/op	       7 allocs/op
+BenchmarkRemoteSend-14       	 1000000	       531.9 ns/op	     607 B/op	       8 allocs/op
+BenchmarkRemoteSend-14       	 1000000	       549.3 ns/op	     610 B/op	       8 allocs/op
+BenchmarkRemoteRequest-14    	   16124	     35636 ns/op	    2289 B/op	      42 allocs/op
+BenchmarkRemoteRequest-14    	   17149	     35457 ns/op	    2289 B/op	      42 allocs/op
+BenchmarkRemoteRequest-14    	   17114	     34950 ns/op	    2289 B/op	      42 allocs/op
+BenchmarkRemoteRequest-14    	   17744	     35542 ns/op	    2289 B/op	      42 allocs/op
+BenchmarkRemoteRequest-14    	   17126	     35733 ns/op	    2289 B/op	      42 allocs/op
 PASS
-ok  	github.com/braid-services/benchmarks/goakt	16.227s
+ok  	github.com/braid-services/benchmarks/goakt	16.294s
 goos: darwin
 goarch: arm64
 pkg: github.com/braid-services/benchmarks/protoactor
 cpu: Apple M3 Max
-BenchmarkLocalSend-14        	 3185670	       192.9 ns/op	       0 B/op	       0 allocs/op
-BenchmarkLocalSend-14        	 3141031	       182.6 ns/op	       0 B/op	       0 allocs/op
-BenchmarkLocalSend-14        	 3395151	       199.2 ns/op	       0 B/op	       0 allocs/op
-BenchmarkLocalSend-14        	 2914227	       179.1 ns/op	       0 B/op	       0 allocs/op
-BenchmarkLocalSend-14        	 3068638	       185.0 ns/op	       0 B/op	       0 allocs/op
-BenchmarkLocalRequest-14     	  249745	      2376 ns/op	     549 B/op	      10 allocs/op
-BenchmarkLocalRequest-14     	  229314	      2392 ns/op	     553 B/op	      10 allocs/op
-BenchmarkLocalRequest-14     	  242035	      2387 ns/op	     550 B/op	      10 allocs/op
-BenchmarkLocalRequest-14     	  249352	      2402 ns/op	     549 B/op	      10 allocs/op
-BenchmarkLocalRequest-14     	  242107	      2402 ns/op	     550 B/op	      10 allocs/op
-BenchmarkRemoteSend-14       	 1849717	       320.3 ns/op	     554 B/op	       9 allocs/op
-BenchmarkRemoteSend-14       	 1855904	       302.4 ns/op	     553 B/op	       9 allocs/op
-BenchmarkRemoteSend-14       	 1897872	       312.7 ns/op	     553 B/op	       9 allocs/op
-BenchmarkRemoteSend-14       	 1865634	       301.2 ns/op	     553 B/op	       9 allocs/op
-BenchmarkRemoteSend-14       	 1837042	       313.9 ns/op	     554 B/op	       9 allocs/op
-BenchmarkRemoteRequest-14    	   10806	     54689 ns/op	    4342 B/op	     103 allocs/op
-BenchmarkRemoteRequest-14    	   10000	     54719 ns/op	    4344 B/op	     103 allocs/op
-BenchmarkRemoteRequest-14    	   10000	     54565 ns/op	    4351 B/op	     103 allocs/op
-BenchmarkRemoteRequest-14    	   10000	     54763 ns/op	    4347 B/op	     103 allocs/op
-BenchmarkRemoteRequest-14    	   10000	     54426 ns/op	    4344 B/op	     103 allocs/op
+BenchmarkLocalSend-14        	 3117327	       193.0 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 3166742	       191.1 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 3116564	       188.9 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 3167832	       191.7 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLocalSend-14        	 2852948	       193.3 ns/op	       0 B/op	       0 allocs/op
+BenchmarkLocalRequest-14     	  236984	      2484 ns/op	     551 B/op	      10 allocs/op
+BenchmarkLocalRequest-14     	  255116	      2425 ns/op	     548 B/op	      10 allocs/op
+BenchmarkLocalRequest-14     	  217566	      2498 ns/op	     555 B/op	      10 allocs/op
+BenchmarkLocalRequest-14     	  239078	      2466 ns/op	     551 B/op	      10 allocs/op
+BenchmarkLocalRequest-14     	  245010	      2513 ns/op	     550 B/op	      10 allocs/op
+BenchmarkRemoteSend-14       	 1939896	       315.9 ns/op	     553 B/op	       9 allocs/op
+BenchmarkRemoteSend-14       	 1820228	       321.5 ns/op	     554 B/op	       9 allocs/op
+BenchmarkRemoteSend-14       	 1974466	       323.9 ns/op	     552 B/op	       9 allocs/op
+BenchmarkRemoteSend-14       	 1904119	       313.4 ns/op	     552 B/op	       9 allocs/op
+BenchmarkRemoteSend-14       	 1912333	       326.3 ns/op	     553 B/op	       9 allocs/op
+BenchmarkRemoteRequest-14    	   10653	     55317 ns/op	    4346 B/op	     103 allocs/op
+BenchmarkRemoteRequest-14    	   10000	     55040 ns/op	    4340 B/op	     103 allocs/op
+BenchmarkRemoteRequest-14    	   10000	     55748 ns/op	    4341 B/op	     103 allocs/op
+BenchmarkRemoteRequest-14    	   10000	     55050 ns/op	    4345 B/op	     103 allocs/op
+BenchmarkRemoteRequest-14    	   10000	     55876 ns/op	    4351 B/op	     103 allocs/op
 PASS
-ok  	github.com/braid-services/benchmarks/protoactor	15.490s
+ok  	github.com/braid-services/benchmarks/protoactor	15.724s
