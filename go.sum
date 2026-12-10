@@ -1,5 +1,5 @@
-braid.services/proc v0.3.2 h1:AprgYQZBVHErTh3FKnF+ndInHxVZxzDCvWfaF5C1USU=
-braid.services/proc v0.3.2/go.mod h1:obPxtAm5dQwC0JWLKAbhBnnK0596ed+XrTBn/NrRjhs=
+braid.services/proc v0.4.0 h1:7ALvN86+OEN9XT8+1VV4x0oiH3UwTyQxga5vIvkkBBM=
+braid.services/proc v0.4.0/go.mod h1:obPxtAm5dQwC0JWLKAbhBnnK0596ed+XrTBn/NrRjhs=
 dario.cat/mergo v1.0.2 h1:85+piFYR1tMbRrLcDwR18y4UKJ3aH1Tbzi24VRW1TK8=
 dario.cat/mergo v1.0.2/go.mod h1:E/hbnu0NxMFBjpMIE34DRGLWqDy0g5FuKDhCb31ngxA=
 ergo.services/ergo v1.999.330 h1:9reLfSUoaAmg1ITcdTGGhJ9UXawQW+xR9yeqHbjsddE=
