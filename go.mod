@@ -3,7 +3,7 @@ module github.com/braid-services/benchmarks
 go 1.27.1
 
 require (
-	braid.services/proc v0.4.2
+	braid.services/proc v0.4.3
 	ergo.services/ergo v1.999.330
 	github.com/anthdm/hollywood v1.0.5
 	github.com/asynkron/protoactor-go v0.0.0-20260118094027-288962e52f3f
