@@ -5,6 +5,10 @@ Go, as [braid.services](https://braid.services) shows it. This repository
 holds the code that measures them and every sample behind the published
 numbers, so you can run the same benchmarks on your own machine.
 
+[Comparing actor libraries](https://braid.services/docs/compare) sets the
+five side by side on everything but speed: messages, transport, restarts
+and clustering, and what braid does not have.
+
 ## Reading the published numbers
 
 Median of five runs on an Apple M3 Max with Go 1.27.3 (macOS arm64),
