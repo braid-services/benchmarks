@@ -11,16 +11,16 @@ and clustering, and what braid does not have.
 
 ## Reading the published numbers
 
-Median of five runs on an Apple M3 Max with Go 1.27.3 (macOS arm64),
-12 December 2026:
+Median of five runs on an Apple M3 Pro with Go 1.27.3 (macOS arm64),
+16 December 2026:
 
 | Library | Local send | Local call | Remote send | Remote call |
 | --- | ---: | ---: | ---: | ---: |
-| proc | 16.7M msg/s | 0.66 µs | 5.9M msg/s | 34.1 µs |
-| Ergo v3 | 5.0M msg/s | 3.28 µs | 1.8M msg/s | 47.2 µs |
-| Hollywood | 15.4M msg/s | 2.46 µs | 4.6M msg/s | 37.4 µs |
-| GoAkt | 10.2M msg/s | 0.62 µs | 1.9M msg/s | 35.9 µs |
-| Proto.Actor | 5.2M msg/s | 2.76 µs | 3.0M msg/s | 55.0 µs |
+| proc | 20.7M msg/s | 0.68 µs | 6.1M msg/s | 34.8 µs |
+| Ergo v3 | 5.2M msg/s | 3.23 µs | 2.0M msg/s | 47.9 µs |
+| Hollywood | 16.2M msg/s | 2.63 µs | 4.6M msg/s | 37.3 µs |
+| GoAkt | 10.2M msg/s | 0.65 µs | 2.2M msg/s | 36.3 µs |
+| Proto.Actor | 5.4M msg/s | 2.57 µs | 3.1M msg/s | 50.3 µs |
 
 Send counts the messages the receiver handles per second (higher is
 better). Call times a request and its reply (lower is better).
@@ -28,7 +28,7 @@ better). Call times a request and its reply (lower is better).
 
 | Library | Version |
 | --- | --- |
-| [proc](https://github.com/braid-services/proc) | [v0.5.0](https://github.com/braid-services/proc/releases/tag/v0.5.0) |
+| [proc](https://github.com/braid-services/proc) | [v0.6.0](https://github.com/braid-services/proc/releases/tag/v0.6.0) |
 | [Ergo](https://ergo.services) | 3.3.0, module version v1.999.330 |
 | [Hollywood](https://github.com/anthdm/hollywood) | v1.0.5 |
 | [GoAkt](https://github.com/tochemey/goakt) | v4.5.6 |
@@ -102,7 +102,7 @@ two runs once it skips the lines that tell them apart:
 go run golang.org/x/perf/cmd/benchstat@latest -ignore date,suite,cpu,goos,goarch results.txt new.txt
 ```
 
-Your machine's numbers will differ from an M3 Max's. Compare the libraries
+Your machine's numbers will differ from an M3 Pro's. Compare the libraries
 with one another within your own run.
 
 ## Measuring another revision of proc
